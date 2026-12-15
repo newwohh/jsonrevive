@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline JSON formatter and validator | JSONRevive</title>
+<meta name="description" content="Pretty-print and validate JSON locally in your browser while preserving large integers and exact numeric text.">
+<link rel="canonical" href="https://newwohh.github.io/jsonrevive/offline-json-formatter/">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Offline JSON formatter and validator | JSONRevive", "url": "https://newwohh.github.io/jsonrevive/offline-json-formatter/", "description": "Pretty-print and validate JSON locally in your browser while preserving large integers and exact numeric text."}</script>
+</head>
+<body>
+<header><div class="shell"><a class="brand" href="../"><img src="../assets/icon.png" width="36" height="36" alt="">JSONRevive</a>
+<nav aria-label="Main"><a href="../features/">Features</a><a href="../offline-json-formatter/">Formatter</a><a href="../support/">Support</a><a href="../#install">Install</a></nav></div></header>
+<main class="shell article"><h1>Offline JSON formatter</h1><p class="intro">Paste JSON to pretty-print and validate it. Formatting runs in this tab after the page has loaded, and number spelling is preserved.</p>
+<form id="formatter"><div class="panes"><label>JSON input<textarea id="input" spellcheck="false" placeholder='{"request_id":900719925474099312345}'></textarea></label>
+<label>Formatted JSON<textarea id="result" readonly spellcheck="false"></textarea></label></div>
+<div class="actions"><button type="submit">Format JSON</button><button type="reset">Clear</button><button type="button" id="copy" disabled>Copy result</button></div><p id="tool-status" role="status"></p></form>
+<noscript>Enable JavaScript to run the formatter locally.</noscript><p>Want a collapsible tree each time you open a JSON URL? <a href="../#install">Install the Chrome extension</a>.</p><script src="../tool.js" defer></script></main>
+<footer><div class="shell"><span>JSONRevive</span><nav aria-label="Footer"><a href="../privacy/">Privacy</a><a href="../support/">Support</a><a href="https://github.com/newwohh/jsonrevive">GitHub</a></nav></div></footer>
+</body></html>

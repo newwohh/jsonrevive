@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support and troubleshooting | JSONRevive</title>
+<meta name="description" content="Fix automatic JSON formatting, Chrome site access and local file permissions, or report a JSONRevive issue.">
+<link rel="canonical" href="https://newwohh.github.io/jsonrevive/support/">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Support and troubleshooting | JSONRevive", "url": "https://newwohh.github.io/jsonrevive/support/", "description": "Fix automatic JSON formatting, Chrome site access and local file permissions, or report a JSONRevive issue."}</script>
+</head>
+<body>
+<header><div class="shell"><a class="brand" href="../"><img src="../assets/icon.png" width="36" height="36" alt="">JSONRevive</a>
+<nav aria-label="Main"><a href="../features/">Features</a><a href="../offline-json-formatter/">Formatter</a><a href="../support/">Support</a><a href="../#install">Install</a></nav></div></header>
+<main class="shell article"><h1>JSONRevive support</h1><h2>JSON Formatter not working?</h2><ol>
+<li>Open the response itself in a new tab. JSON embedded in an HTML page or shown inside an app stays with that page.</li>
+<li>In Chrome’s extension details, check that JSONRevive is enabled and has site access for the endpoint. Reload the tab after changing access.</li>
+<li>Check that the response is strict JSON and that the server serves a JSON media type. Plain text must be a complete object or array. If Chrome downloads the response, open the downloaded file from the JSONRevive toolbar workspace.</li>
+<li>If another formatter is enabled, disable it temporarily and reload. Test a scrubbed payload in the workspace to see validation errors.</li></ol>
+<h2>Local file access</h2><p>The workspace file picker works without broad file access. For direct <code>file://</code> tabs, enable <strong>Allow access to file URLs</strong> under the extension’s details.</p>
+<h2>Report an issue</h2><p>Include your Chrome and extension versions, the response content type and a minimal synthetic example. Remove tokens, internal URLs and private payloads from public issues.</p><a class="cta" href="https://github.com/newwohh/jsonrevive/issues/new/choose">Open an issue on GitHub</a></main>
+<footer><div class="shell"><span>JSONRevive</span><nav aria-label="Footer"><a href="../privacy/">Privacy</a><a href="../support/">Support</a><a href="https://github.com/newwohh/jsonrevive">GitHub</a></nav></div></footer>
+</body></html>

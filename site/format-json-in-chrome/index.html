@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to format JSON automatically in Chrome | JSONRevive</title>
+<meta name="description" content="Set up automatic JSON pretty printing in Chrome and troubleshoot MIME types, downloads and local files.">
+<link rel="canonical" href="https://newwohh.github.io/jsonrevive/format-json-in-chrome/">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How to format JSON automatically in Chrome | JSONRevive", "url": "https://newwohh.github.io/jsonrevive/format-json-in-chrome/", "description": "Set up automatic JSON pretty printing in Chrome and troubleshoot MIME types, downloads and local files."}</script>
+</head>
+<body>
+<header><div class="shell"><a class="brand" href="../"><img src="../assets/icon.png" width="36" height="36" alt="">JSONRevive</a>
+<nav aria-label="Main"><a href="../features/">Features</a><a href="../offline-json-formatter/">Formatter</a><a href="../support/">Support</a><a href="../#install">Install</a></nav></div></header>
+<main class="shell article"><h1>How to format JSON automatically in Chrome</h1><p class="intro">A Chrome JSON formatter turns a standalone API response into an indented, collapsible tree each time you open the URL.</p>
+<ol><li><a href="../#install">Install JSONRevive</a> and leave site access enabled for the API you want to inspect.</li><li>Open the endpoint directly in a Chrome tab. JSONRevive recognizes JSON media types and strict object or array responses served as plain text.</li><li>Use the tree to fold objects and arrays. Search for a field or value, select a row, then copy its JSONPath from the inspector.</li></ol>
+<h2>If Chrome shows raw text or downloads the file</h2><p>Check <strong>Network → Headers</strong> in DevTools for the <code>Content-Type</code> response header. If you control the endpoint, serve JSON as <code>application/json</code>. For downloads, open the toolbar workspace and choose the downloaded file. For a payload copied from an HTML page or a DevTools response, use the workspace or the <a href="../offline-json-formatter/">browser formatter</a>.</p>
+<h2>Open local JSON directly</h2><p>Visit <code>chrome://extensions</code>, open JSONRevive’s details, and enable <strong>Allow access to file URLs</strong>. Open your local <code>.json</code> file in a new Chrome tab. See <a href="../support/">support</a> for other common cases.</p></main>
+<footer><div class="shell"><span>JSONRevive</span><nav aria-label="Footer"><a href="../privacy/">Privacy</a><a href="../support/">Support</a><a href="https://github.com/newwohh/jsonrevive">GitHub</a></nav></div></footer>
+</body></html>

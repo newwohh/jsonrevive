@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://newwohh.github.io/jsonrevive/sitemap.xml
